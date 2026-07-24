@@ -6,25 +6,41 @@ No employer / proprietary telemetry.
 **Program:** OSR-FAT — OSINT Signal Reliability for Fraud & Account Takeover  
 **Author:** Abinash Panda ([@abinash271997](https://github.com/abinash271997))
 
-## Quick start
+## Quick start (local)
 
 ```bash
 git clone git@github.com:abinash271997/OSINT.git
-cd osint-research
+cd OSINT
 
 # deps (use public PyPI if a corporate index blocks packages)
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt --index-url https://pypi.org/simple/
+python -m ipykernel install --user --name=osint-research --display-name="Python (osint-research)"
 
 # refresh Abuse.ch dumps into data/
-python3 scripts/00_fetch_public_feeds.py
+python scripts/00_fetch_public_feeds.py
 
 # RQ1 descriptives
-python3 scripts/01_feed_reliability.py
+python scripts/01_feed_reliability.py
 
 # RQ2–RQ3 Kaplan–Meier + plots
-python3 scripts/02_time_to_offline_survival.py
+python scripts/02_time_to_offline_survival.py
 ```
+
+### Jupyter (local)
+
+```bash
+source .venv/bin/activate
+jupyter lab
+# open notebooks/01_feed_reliability.ipynb or 02_time_to_offline_survival.ipynb
+# Kernel: "Python (osint-research)"
+```
+
+### Google Colab
+
+- Bootstrap (clone + fetch + run CLI): [notebooks/00_colab_bootstrap.ipynb](https://colab.research.google.com/github/abinash271997/OSINT/blob/main/notebooks/00_colab_bootstrap.ipynb)
+- RQ1: [notebooks/01_feed_reliability.ipynb](https://colab.research.google.com/github/abinash271997/OSINT/blob/main/notebooks/01_feed_reliability.ipynb)
+- RQ2–RQ3: [notebooks/02_time_to_offline_survival.ipynb](https://colab.research.google.com/github/abinash271997/OSINT/blob/main/notebooks/02_time_to_offline_survival.ipynb)
 
 ## Layout
 
@@ -36,7 +52,7 @@ python3 scripts/02_time_to_offline_survival.py
 | `scripts/` | Numbered experiments (`00_`, `01_`, …) |
 | `data/` | Raw public dumps (git-ignored; re-fetchable) |
 | `results/` | JSON/CSV summaries + `figures/` |
-| `notebooks/` | Exploratory notebooks (optional) |
+| `notebooks/` | Jupyter / Colab research notebooks (RQ1, RQ2–RQ3, Colab bootstrap) |
 | `prototype_osr_fat.py` | Legacy one-shot; prefer `scripts/01_*` |
 | `CITATION.cff` | Citation metadata for the repo |
 

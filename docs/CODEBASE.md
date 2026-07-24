@@ -25,7 +25,18 @@ Keep this file updated when you add or rename scripts.
 | `osr/data_loaders.py` | Fetch-path constants, `load_urlhaus`, `load_threatfox`, `extract_domain` |
 | `osr/metrics.py` | Reusable stats (e.g. Gini) |
 
+## Notebooks
+
+| Notebook | Role |
+|----------|------|
+| `notebooks/00_colab_bootstrap.ipynb` | Colab-only: clone repo, install, fetch, run CLI scripts |
+| `notebooks/01_feed_reliability.ipynb` | Interactive RQ1 (local kernel or Colab) |
+| `notebooks/02_time_to_offline_survival.ipynb` | Interactive RQ2–RQ3 KM plots |
+
+Prefer CLI scripts for reproducible artifacts; notebooks for exploration.
+
 ## Changelog (manual)
 
+- **2026-07-23** — Local `.venv` verified; Jupyter notebooks + Colab bootstrap added.
 - **2026-07-23** — Initial OSR layout: thin Paper 0 draft, shared `osr` package, scripts 00–02, survival KM plots; RQ3 stratifies by primary tag (`threat` is constant in recent dumps).
 - **2026-07-18** — First one-file prototype (`prototype_osr_fat.py`) on Abuse.ch recent dumps.

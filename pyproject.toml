@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["jupyter>=1.0", "ipykernel>=6.0"]
+dev = ["jupyter>=1.0", "ipykernel>=6.0", "ipywidgets>=8.0"]
 
 [tool.setuptools.packages.find]
 include = ["osr*"]
