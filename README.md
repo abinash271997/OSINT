@@ -9,7 +9,7 @@ No employer / proprietary telemetry.
 ## Quick start
 
 ```bash
-git clone git@github.com:abinash271997/osint-research.git
+git clone git@github.com:abinash271997/OSINT.git
 cd osint-research
 
 # deps (use public PyPI if a corporate index blocks packages)

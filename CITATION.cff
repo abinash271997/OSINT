@@ -6,7 +6,7 @@ authors:
   - family-names: Panda
     given-names: Abinash
     alias: abinash271997
-repository-code: "https://github.com/abinash271997/osint-research"
+repository-code: "https://github.com/abinash271997/OSINT"
 license: MIT
 abstract: >-
   Public-data-only research workspace measuring reliability and decay of open
