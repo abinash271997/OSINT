@@ -1,0 +1,66 @@
+{
+  "experiment": "01_feed_reliability",
+  "snapshot_window": {
+    "urlhaus_dateadded_min": "2026-06-18 00:04:09+00:00",
+    "urlhaus_dateadded_max": "2026-07-18 04:30:26+00:00",
+    "threatfox_first_seen_min": "2021-09-18 17:39:24+00:00",
+    "threatfox_first_seen_max": "2026-07-18 04:24:11+00:00"
+  },
+  "feeds": {
+    "urlhaus_rows": 20657,
+    "threatfox_rows": 5040,
+    "urlhaus_domains": 1083,
+    "threatfox_domains": 2017,
+    "domain_overlap": 100,
+    "overlap_vs_urlhaus": 0.09233610341643583,
+    "overlap_vs_threatfox": 0.0495785820525533
+  },
+  "urlhaus_status": {
+    "offline": 14483,
+    "online": 6174
+  },
+  "urlhaus_offline_rate": 0.701118264994917,
+  "urlhaus_reporter_gini": 0.9079253468019988,
+  "urlhaus_top_reporters": {
+    "anonymous": 6639,
+    "geenensp": 4942,
+    "abuse_ch": 1639,
+    "botnetkiller": 1593,
+    "GAYINT_DOT_ORG": 1509,
+    "BlinkzSec": 856,
+    "burger": 856,
+    "botnetkiIIer": 624,
+    "abus3reports": 391,
+    "JAMESWT_WT": 306
+  },
+  "urlhaus_tag_entropy_bits": 4.320698619951893,
+  "urlhaus_unique_tags": 456,
+  "threatfox_ioc_types": {
+    "ip:port": 2472,
+    "domain": 2145,
+    "url": 366,
+    "sha256_hash": 19,
+    "sha1_hash": 19,
+    "md5_hash": 19
+  },
+  "threatfox_confidence": {
+    "n": 5040,
+    "mean": 88.07301587301588,
+    "p50": 100.0,
+    "p10": 75.0,
+    "p90": 100.0
+  },
+  "threatfox_malware_gini": 0.8416727716727717,
+  "threatfox_top_malware": {
+    "Cobalt Strike": 1383,
+    "MetaStealer": 997,
+    "Unknown malware": 472,
+    "Remcos": 369,
+    "AdaptixC2": 307,
+    "AsyncRAT": 291,
+    "ClearFake": 216,
+    "Vidar": 156,
+    "DCRat": 102,
+    "Havoc": 83
+  }
+}

@@ -1,0 +1,30 @@
+# Raw feeds (re-fetch with scripts/00_fetch_public_feeds.py)
+data/*
+!data/README.md
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local secrets / tokens
+*.pem
+credentials.json

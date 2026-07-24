@@ -1,0 +1,92 @@
+{
+  "experiment": "02_time_to_offline_survival",
+  "meta": {
+    "snapshot_utc": "2026-07-18 04:30:26+00:00",
+    "n_input_rows": 20657,
+    "n_survival_rows": 16488,
+    "n_events": 10314,
+    "n_censored": 6174,
+    "excluded": {
+      "missing_dateadded": 0,
+      "offline_missing_last_online": 4169,
+      "bad_duration": 0,
+      "other_status": 0
+    }
+  },
+  "overall": {
+    "median_survival_hours": 50.99861111111111,
+    "n_observed": 10314,
+    "n_at_entry": 16488
+  },
+  "duration_hours_describe_events": {
+    "count": 10314.0,
+    "mean": 42.56286929308599,
+    "std": 83.53335819565399,
+    "min": 0.0,
+    "25%": 2.1656944444444446,
+    "50%": 11.45125,
+    "75%": 40.31319444444444,
+    "max": 704.5208333333334
+  },
+  "duration_hours_describe_censored": {
+    "count": 6174.0,
+    "mean": 536.5721495158909,
+    "std": 180.9509558549166,
+    "min": 0.0,
+    "25%": 613.9838194444444,
+    "50%": 614.1511111111112,
+    "75%": 614.3352777777778,
+    "max": 717.3847222222222
+  },
+  "strata_by_primary_tag": {
+    "luajit-loader": {
+      "median_survival_hours": null,
+      "n_observed": 101,
+      "n_at_entry": 5049
+    },
+    "32-bit": {
+      "median_survival_hours": 14.456944444444444,
+      "n_observed": 4609,
+      "n_at_entry": 4866
+    },
+    "elf": {
+      "median_survival_hours": 19.247222222222224,
+      "n_observed": 1524,
+      "n_at_entry": 1791
+    },
+    "mozi": {
+      "median_survival_hours": 9.05638888888889,
+      "n_observed": 845,
+      "n_at_entry": 872
+    },
+    "botnetdomain": {
+      "median_survival_hours": 4.598333333333334,
+      "n_observed": 648,
+      "n_at_entry": 690
+    },
+    "untagged": {
+      "median_survival_hours": 6.7225,
+      "n_observed": 649,
+      "n_at_entry": 689
+    }
+  },
+  "logrank_top2_primary_tag": {
+    "strata": [
+      "luajit-loader",
+      "32-bit"
+    ],
+    "test_statistic": 11380.250733520601,
+    "p_value": 0.0
+  },
+  "artifacts": {
+    "km_overall_png": "results/figures/km_overall.png",
+    "km_by_primary_tag_png": "results/figures/km_by_primary_tag.png",
+    "survival_table_csv": "results/02_survival_table.csv"
+  },
+  "caveats": [
+    "Recent dump is left-truncated (~30d window); long survivors are underrepresented.",
+    "last_online for offline rows is a feed-reported proxy, not independent probe timestamps.",
+    "Offline without last_online excluded from likelihood.",
+    "URLhaus threat column may be constant; stratification uses primary tag instead."
+  ]
+}
